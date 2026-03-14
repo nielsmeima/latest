@@ -1,0 +1,8 @@
+[package]
+name = "latest"
+version = "0.1.0"
+edition = "2024"
+description = "Self-update check for local Rust CLI tools via git"
+license = "MIT"
+
+[dependencies]
